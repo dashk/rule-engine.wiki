@@ -3,6 +3,12 @@
 ## Use Cases
 1. As an engineer, given a set of rules, I can ask rule engine to evaluate all rules for me based on given data.
 
+## In Scope
+Simple boolean algebra with ANDs & ORs.
+
+## Not in Scope (Yet)
+Parenthesis :)
+
 ## Planned API
 
     // Create an instance of Rule Engine
