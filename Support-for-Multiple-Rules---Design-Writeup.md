@@ -3,8 +3,7 @@
 ## Use Cases
 1. As an engineer, given a set of rules, I can ask rule engine to evaluate all rules for me based on given data.
 
-## Spec
-1. Ability to add rules to rule engine
+## Planned API
 
     // Create an instance of Rule Engine
     var RuleEngine = require('rule-engine');
